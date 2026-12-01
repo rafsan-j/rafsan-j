@@ -6,7 +6,7 @@
     - assets/languages.svg  (animated progress bars, counted from the 30 public repos)
     - the typing SVG below (readme-typing-svg, live)
     - the contribution snake (generated daily by .github/workflows/snake.yml)
-    - github-readme-stats / streak / trophy / activity graph (live images, update on every view)
+    - streak (live image, updates on every view) — stats cards, activity graph and trophies were removed 2026-12-01 because those services return 503 / 402
   To use: this file goes in a public repo named exactly `rafsan-j` (same as the username),
   on the `main` branch, as README.md. That is what makes it show on github.com/rafsan-j.
 -->
@@ -88,21 +88,10 @@ Counted from my 30 public repositories by primary language (1 Dec 2026). It's a 
 
 ### 📊 GitHub, live
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rafsan-j&show_icons=true&theme=dark&bg_color=050608&title_color=E6C48F&icon_color=6FA3A0&text_color=EDE7DA&border_color=262A28&hide_border=false" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafsan-j&layout=compact&theme=dark&bg_color=050608&title_color=E6C48F&text_color=EDE7DA&border_color=262A28&hide_border=false" alt="Top languages" />
-</p>
+<!-- Stats cards, activity graph and trophies removed 2026-12-01: those third-party services return 503 / 402 for this account. Streak (working) and the repo language bars above stay. -->
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=rafsan-j&theme=dark&background=050608&border=262A28&stroke=E6C48F&ring=E6C48F&fire=E6C48F&currStreakNum=EDE7DA&sideNums=EDE7DA&currStreakLabel=E6C48F&sideLabels=EDE7DA&dates=9A9891" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rafsan-j&bg_color=050608&color=EDE7DA&line=E6C48F&point=E6C48F&area=true&hide_border=true" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rafsan-j&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies" />
 </p>
 
 ---
