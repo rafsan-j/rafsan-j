@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Rafsan Jani — portfolio banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050608"/>
+      <stop offset="1" stop-color="#0E0F12"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E6C48F"/>
+      <stop offset="1" stop-color="#F0D3A5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#E6C48F" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#E6C48F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <rect width="1200" height="380" fill="url(#glow)"/>
+  <!-- monsoon rain, animated -->
+  <g stroke="#6FA3A0" stroke-width="2" stroke-linecap="round" opacity="0.45">
+    <line x1="120" y1="-20" x2="100" y2="60"><animate attributeName="y1" values="-40;400" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y2" values="40;480" dur="1.6s" repeatCount="indefinite"/></line>
+    <line x1="340" y1="-20" x2="320" y2="60"><animate attributeName="y1" values="-40;400" dur="2.1s" repeatCount="indefinite"/><animate attributeName="y2" values="40;480" dur="2.1s" repeatCount="indefinite"/></line>
+    <line x1="560" y1="-20" x2="540" y2="60"><animate attributeName="y1" values="-40;400" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y2" values="40;480" dur="1.8s" repeatCount="indefinite"/></line>
+    <line x1="780" y1="-20" x2="760" y2="60"><animate attributeName="y1" values="-40;400" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y2" values="40;480" dur="2.4s" repeatCount="indefinite"/></line>
+    <line x1="1000" y1="-20" x2="980" y2="60"><animate attributeName="y1" values="-40;400" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y2" values="40;480" dur="1.9s" repeatCount="indefinite"/></line>
+    <line x1="1140" y1="-20" x2="1120" y2="60"><animate attributeName="y1" values="-40;400" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y2" values="40;480" dur="2.2s" repeatCount="indefinite"/></line>
+  </g>
+  <!-- drifting particles -->
+  <g fill="#E6C48F">
+    <circle cx="180" cy="120" r="3" opacity="0.8"><animate attributeName="cy" values="120;100;120" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0.3;0.8" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="1020" cy="90" r="2.5" opacity="0.7"><animate attributeName="cy" values="90;70;90" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="300" r="3" opacity="0.6"><animate attributeName="cy" values="300;280;300" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="300" r="2" opacity="0.5"><animate attributeName="cy" values="300;285;300" dur="3.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="60" y="72" font-family="monospace" font-size="15" letter-spacing="4" fill="#E6C48F">RAFSAN JANI — CSE, SUST · SYLHET, BANGLADESH</text>
+  <defs>
+    <clipPath id="slice-top"><rect x="0" y="95" width="1200" height="32"/></clipPath>
+    <clipPath id="slice-mid"><rect x="0" y="140" width="1200" height="28"/></clipPath>
+  </defs>
+  <g font-family="Arial Black, Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="2">
+    <!-- BOLD glitch: permanent faint RGB split + hard flashing slices, ~every 1.6s -->
+    <text x="48" y="185" textLength="420" fill="#6AD1A6" opacity="0.28">RAFSAN</text>
+    <text x="64" y="185" textLength="420" fill="#C97E5C" opacity="0.28">RAFSAN</text>
+    <text x="56" y="185" textLength="420" fill="#6AD1A6" opacity="0">RAFSAN<animate attributeName="opacity" values="0;0.95;0;0.9;0;0.95;0;0" keyTimes="0;0.12;0.2;0.32;0.42;0.55;0.62;1" dur="1.6s" repeatCount="indefinite"/><animate attributeName="x" values="56;42;68;44;66;56;56;56" keyTimes="0;0.12;0.2;0.32;0.42;0.55;0.62;1" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="185;182;188;183;187;185;185;185" keyTimes="0;0.12;0.2;0.32;0.42;0.55;0.62;1" dur="1.6s" repeatCount="indefinite"/></text>
+    <text x="56" y="185" textLength="420" fill="#C97E5C" opacity="0">RAFSAN<animate attributeName="opacity" values="0;0;0.9;0;0.95;0;0.9;0" keyTimes="0;0.12;0.2;0.32;0.42;0.55;0.62;1" dur="1.6s" repeatCount="indefinite"/><animate attributeName="x" values="56;70;44;68;46;56;56;56" keyTimes="0;0.12;0.2;0.32;0.42;0.55;0.62;1" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="185;188;182;187;183;185;185;185" keyTimes="0;0.12;0.2;0.32;0.42;0.55;0.62;1" dur="1.6s" repeatCount="indefinite"/></text>
+    <text x="56" y="185" textLength="420" fill="#EDE7DA" clip-path="url(#slice-top)" opacity="0">RAFSAN<animate attributeName="opacity" values="0;0.9;0;0.9;0;0" keyTimes="0;0.15;0.3;0.45;0.6;1" dur="1.6s" repeatCount="indefinite"/><animate attributeName="x" values="56;70;56;44;56;56" keyTimes="0;0.15;0.3;0.45;0.6;1" dur="1.6s" repeatCount="indefinite"/></text>
+    <text x="56" y="185" textLength="420" fill="#EDE7DA" clip-path="url(#slice-mid)" opacity="0">RAFSAN<animate attributeName="opacity" values="0;0;0.9;0;0.9;0" keyTimes="0;0.15;0.3;0.45;0.6;1" dur="1.6s" repeatCount="indefinite"/><animate attributeName="x" values="56;56;42;56;68;56" keyTimes="0;0.15;0.3;0.45;0.6;1" dur="1.6s" repeatCount="indefinite"/></text>
+    <text x="56" y="185" textLength="420" fill="#EDE7DA">RAFSAN</text>
+    <text x="492" y="185" fill="#EDE7DA">JANI</text>
+  </g>
+  <text x="60" y="240" font-family="Georgia, serif" font-size="34" font-style="italic" fill="url(#gold)">focused. disciplined. dedicated.</text>
+  <text x="60" y="292" font-family="monospace" font-size="17" fill="#EDE7DA" opacity="0.75">CSE Undergraduate · SUST, Sylhet · Building in public</text>
+  <rect x="60" y="318" width="180" height="2" fill="#E6C48F">
+    <animate attributeName="width" values="180;320;180" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="60" y="352" font-family="monospace" font-size="13" letter-spacing="2" fill="#9A9891">SCROLL DOWN — THE WORK IS BELOW ↓</text>
+</svg>

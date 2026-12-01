@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240" role="img" aria-label="Public repositories by primary language: TypeScript 12 of 30, JavaScript 6 of 30, HTML 4 of 30, other 8 of 30">
+  <rect width="800" height="240" rx="12" fill="#050608"/>
+  <text x="24" y="34" font-family="monospace" font-size="14" letter-spacing="3" fill="#E6C48F">MY REPOSITORIES — BY PRIMARY LANGUAGE</text>
+  <text x="24" y="56" font-family="monospace" font-size="12" fill="#9A9891">Share of 30 public repos · counted 1 Dec 2026 · not a skill rating</text>
+  <g font-family="monospace" font-size="14" fill="#EDE7DA">
+    <text x="24" y="96">TypeScript</text>
+    <rect x="160" y="82" width="520" height="14" rx="7" fill="#1A1C20"/>
+    <rect x="160" y="82" width="0" height="14" rx="7" fill="#3178C6"><animate attributeName="width" values="0;208" dur="1.2s" fill="freeze"/></rect>
+    <text x="700" y="96" fill="#E6C48F">40% · 12</text>
+    <text x="24" y="136">JavaScript</text>
+    <rect x="160" y="122" width="520" height="14" rx="7" fill="#1A1C20"/>
+    <rect x="160" y="122" width="0" height="14" rx="7" fill="#F7DF1E"><animate attributeName="width" values="0;104" dur="1.2s" begin="0.15s" fill="freeze"/></rect>
+    <text x="700" y="136" fill="#E6C48F">20% · 6</text>
+    <text x="24" y="176">HTML</text>
+    <rect x="160" y="162" width="520" height="14" rx="7" fill="#1A1C20"/>
+    <rect x="160" y="162" width="0" height="14" rx="7" fill="#E34F26"><animate attributeName="width" values="0;70" dur="1.2s" begin="0.3s" fill="freeze"/></rect>
+    <text x="700" y="176" fill="#E6C48F">13% · 4</text>
+    <text x="24" y="216">Other</text>
+    <rect x="160" y="202" width="520" height="14" rx="7" fill="#1A1C20"/>
+    <rect x="160" y="202" width="0" height="14" rx="7" fill="#6FA3A0"><animate attributeName="width" values="0;140" dur="1.2s" begin="0.45s" fill="freeze"/></rect>
+    <text x="700" y="216" fill="#E6C48F">27% · 8</text>
+    <text x="24" y="232" font-family="monospace" font-size="11" fill="#9A9891">Other = C · Kotlin · TeX · SCSS · PLpgSQL · 3 with no language set</text>
+  </g>
+</svg>
